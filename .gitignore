@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Ambiente Virtual
+venv/
+
+# Arquivos de cache e compilação do Python
+__pycache__/
+*.pyc
+*.pyd
+.ipynb_checkpoints/
+
+# Arquivos de Sistema e IDEs (Opcional, mas recomendado)
+.DS_Store
+.vscode/
+
+projeto_lnpg/
